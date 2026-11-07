@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Sundas 👋
 
-<!--
-**Sundas-hafeez/Sundas-hafeez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+From Karachi, Pakistan 🇵🇰 | Learning Generative AI and Python.
 
-Here are some ideas to get you started:
+## 🌱 Currently
+- Doing a Generative AI course
+- Building small Python projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+
+
+
+![Generative AI](https://img.shields.io/badge/Generative_AI-learning-blueviolet?style=for-the-badge)
+
+
+
+## 🚀 Projects
+- [Currency Rate Checker](https://github.com/Sundas-hafeez/my-first-project): finds the latest USD to PKR rate using the Groq API.
+- [Semantic Search](https://github.com/Sundas-hafeez/my-first-project): finds the most similar sentence by meaning using `sentence-transformers`.
